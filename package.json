@@ -1,0 +1,11 @@
+{
+  "name": "postgresql-dba-adventure",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "PostgreSQL DBA Adventure — 純前端 PostgreSQL DBA 實戰養成遊戲（模擬器，非真實資料庫）",
+  "scripts": {
+    "test": "node --test \"tests/*.test.js\"",
+    "serve": "npx --yes http-server -c-1 -p 8080 ."
+  }
+}
